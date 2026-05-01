@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "734190183466",
+    "project_id": "zoom-app-7f358",
+    "storage_bucket": "zoom-app-7f358.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734190183466:android:b8082a832bf72eef3d8f53",
+        "android_client_info": {
+          "package_name": "com.tantawy.example.zoom_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "734190183466-gpks6tnghtvcan3mc0mbejm18hbo4eh5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tantawy.example.zoom_app",
+            "certificate_hash": "1562bdea34d4194882c734f922c2ad1dd23ed94f"
+          }
+        },
+        {
+          "client_id": "734190183466-ess1uec0cotb371eptvljshbllblpnpn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbAeIWc4i8lEbe6AeMycdyfqIpK3WcyoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "734190183466-ess1uec0cotb371eptvljshbllblpnpn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "734190183466-c0oodn9tdvsdbpv7tn84lbtk3alj1rhd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.zoomApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
